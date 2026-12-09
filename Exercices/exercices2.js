@@ -10,10 +10,11 @@ app.get('/detailMateriel/:code',(req,res)=>{
 
     // Ajoutez cet exemple à votre fichier 'app.js' et vérifiez les changements sur le site - page materiels puis detail.
     let qr = `SELECT m.code, 
-                m.dateCreation AS date_Creation, 
+                m.dateCreation AS date_creation, 
                 m.modele, m.marque,
-                m.dateAchat AS date_Achat, 
-                m.prixAchat, m.photo, m.type
+                m.dateAchat AS date_achat, 
+                m.prixAchat as prixachat,
+                m.photo, m.type
             FROM catsEye.materiels m 
             WHERE m.code = '${gCode}';`;
 

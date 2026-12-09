@@ -13,7 +13,7 @@ Cas valide : l'id de l'utilisateur
 Cas non valide : "-1"
 => Ecrivez la requête et insérez là dans le code ci-dessous entre les quotes ` => [Alt Gr + 7].
 */
-    let qr = `requête`; 
+    let qr = `requete`; 
 
     db.query(qr,(err,result)=>{
         if(err){
