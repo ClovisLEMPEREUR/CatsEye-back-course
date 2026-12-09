@@ -75,7 +75,7 @@ Il est nécéssaire d'afficher via cette API les champs (colonnes) : id, nom, pr
 Le resultat sera trié par ordre croissant des noms puis des prénoms.
 => Ecrivez la requête et insérez là dans le code ci-dessous entre les quotes ` =>[Alt Gr + 7].
 */
-    let qr = 'requere';
+    let qr = `requete`;
 
     db.query(qr,(err,result)=>{
         if(err){
