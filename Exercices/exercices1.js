@@ -43,6 +43,7 @@ app.get('/listeMateriels',(req,res)=>{
 /*
 l'url suivante '/listeMateriels' doit fournir les données de la liste des matériels visible dans l'application catseye.sio.local
 Il est nécéssaire d'afficher via cette API les champs (colonnes) : code, marque, modele, prixAchat de la table materiels.
+renommer le champ (colonne) prixAchat en 'prixachat'
 Le resultat sera trié par ordre croissant dex prix.
 Conceil de BONNES PRATIQUES : utiliser un alias de table.
 => Ecrivez la requête et insérez là dans le code ci-dessous entre les quotes ` =>[Alt Gr + 7].

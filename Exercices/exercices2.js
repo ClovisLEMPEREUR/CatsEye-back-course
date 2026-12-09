@@ -50,7 +50,7 @@ app.get('/detailMateriel/:code',(req,res)=>{
 // *************************************************
 
 // QUESTION 3) 
-app.get('/detailAdherents/:id',(req,res)=>{
+app.get('/detailAdherent/:id',(req,res)=>{
     let gId=req.params.id;
 /*
 L'url ci-dessus permet de fournir les données du détail d'un adhérent choisi dans l'application catseye.sio.local 
