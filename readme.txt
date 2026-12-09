@@ -2,7 +2,7 @@ Titre : API REST (Back) pour le site web Cat's Eye
 Auteur : Clovis LEMPEREUR
 Contexte : Cat's Eye
 Section : STS SIO
-Organisation : Autonomie
+Organisation : Equipe de 2 étudiants
 
 --------------
 Pré requis:
